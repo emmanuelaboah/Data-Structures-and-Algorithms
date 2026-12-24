@@ -1,17 +1,12 @@
-# Return the factorial of any number
+"""Recursive factorial for small nonnegative integers."""
+
+
 def factorial(n):
-    """
-    Calculate n!
+    if type(n) is not int or n < 0:
+        raise ValueError("Expected a nonnegative integer")
+    return 1 if n == 0 else n * factorial(n - 1)
 
-    Args:
-       n(int): factorial to be computed
-    Returns:
-       n!
-    """
-	if n == 0:
-        return 1  # by definition of 0!
-    return n * factorial(n-1)
 
-print ("Pass" if (1 == factorial(0)) else "Fail")
-print ("Pass" if  (1 == factorial(1)) else "Fail")
-print ("Pass" if  (120 == factorial(5)) else "Fail")
+if __name__ == "__main__":
+    assert factorial(0) == factorial(1) == 1
+    assert factorial(5) == 120
