@@ -1,8 +1,7 @@
-# Unscramble Computer Science Problems: Investigating Texts and Calls
-Reference: <i class="icon-cog"></i> **[Data Structures and Algorithms Nanodegree](https://www.udacity.com/course/nd256)**
+# Call and text records
 
-## About
-This project contains five tasks based on a sampled set of calls and texts exchanged during september 2016.
-I used python to analyze and answer questions about the text and calls contained in the dataset. Finally, I performed a runtime analysis of my solution in order to determine the efficiency.
+Counting, aggregation and set differences from the Udacity Data Structures and Algorithms Nanodegree.
 
-## Details of the Project
+[Standalone project and synthetic examples](https://github.com/emmanuelaboah/Investigating-Texts-and-Calls-Project) · [Runtime analysis](Runtime%20Analysis%20file.txt) · [All projects](../README.md)
+
+[Task 3](Task3.py) reads calls once to collect destination codes and compute the share of calls between Bangalore fixed lines. A call to Bangalore from another city is excluded from the denominator.

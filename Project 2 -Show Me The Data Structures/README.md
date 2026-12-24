@@ -1,15 +1,5 @@
-## Show_Me_The_Data_Structures_Project
-The solution to these projects can be found at: <i class="icon-cog"></i> **[Show_Me_The_Data_Structures_Project](https://github.com/aboahemmanuel01/Show_Me_The_Data_Structures_Project)**
+# Data structures
 
-This repo contains a variety of projects related to different forms of data structures
-The projects are divided into six sections which cover a variety of topics related to data structures.
-Each project contains a clean and efficient answer in Python, as well as a text explanation of the efficiency of my code and design choices.
+Caches, prefix codes and nested groups. Part of the Udacity Data Structures and Algorithms Nanodegree.
 
-The six projects in this repo are as follow:
-```
-1. Least Recently Used Cache
-2. Finding Files
-3. Huffman Encoding
-4. Active Directory
-5. Blockchain
-6. Union and Intersection of Two Linked Lists
+[Open the standalone project](https://github.com/emmanuelaboah/Show_Me_The_Data_Structures_Project) · [All projects](../README.md)

@@ -1,6 +1,5 @@
-## Route_Planner-Project
+# Route planning
 
-The solution to this project can be found at: <i class="icon-cog"></i> **[Route_Planner_Project](https://github.com/aboahemmanuel01/Route_Planner-Project)**
+Shortest paths on a road graph. Part of the Udacity Data Structures and Algorithms Nanodegree.
 
-In this project, I used the A* search algorithm to implement a "Google-maps" style route planning algorithm.
-
+[Open the standalone project](https://github.com/emmanuelaboah/Route_Planner-Project) · [All projects](../README.md)
